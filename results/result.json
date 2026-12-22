@@ -1,0 +1,17 @@
+{
+ "name": "pub_tvl",
+ "group": "PUB_A",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "loads, stable output (example input only)",
+ "metric": "output shape",
+ "value": null,
+ "chance": null,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.002,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-22 15:48",
+ "notes": "TVL (Fu et al. 2024) tactile encoder ViT-Tiny, mlfu7/Touch-Vision-Language-Models ckpt/tvl_enc; code https://github.com/Max-Fu/tvl; matched keys 0.99; output (2, 192); example input only (no matching data on the server); seed 777"
+}
